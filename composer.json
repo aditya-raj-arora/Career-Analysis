@@ -1,0 +1,6 @@
+{
+    "require": {
+        "jpgraph/jpgraph": "^4.0",
+        "tecnickcom/tcpdf": "^6.10"
+    }
+}

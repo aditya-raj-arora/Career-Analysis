@@ -1,0 +1,44 @@
+[29-Dec-2025 07:23:16 UTC] PHP Warning:  require_once(vendor/mitoteam/jpgraph/src/jpgraph.php): Failed to open stream: No such file or directory in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 11
+[29-Dec-2025 07:23:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/mitoteam/jpgraph/src/jpgraph.php' (include_path='.;C:\php\pear') in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php:11
+Stack trace:
+#0 {main}
+  thrown in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 11
+[29-Dec-2025 07:24:35 UTC] PHP Warning:  require_once(vendor/mitoteam/jpgraph/src/jpgraph_bar.php): Failed to open stream: No such file or directory in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 12
+[29-Dec-2025 07:24:35 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/mitoteam/jpgraph/src/jpgraph_bar.php' (include_path='.;C:\php\pear') in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 12
+[29-Dec-2025 07:32:22 UTC] PHP Warning:  require_once(vendor/mitoteam/jpgraph/src/jpgraph_bar.php): Failed to open stream: No such file or directory in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 12
+[29-Dec-2025 07:32:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/mitoteam/jpgraph/src/jpgraph_bar.php' (include_path='.;C:\php\pear') in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 12
+[29-Dec-2025 07:42:19 UTC] PHP Warning:  The use statement with non-compound name 'TCPDF' has no effect in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 66
+[29-Dec-2025 07:42:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function imagecreatetruecolor() in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php:17
+Stack trace:
+#0 {main}
+  thrown in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 17
+[29-Dec-2025 07:43:59 UTC] PHP Warning:  The use statement with non-compound name 'TCPDF' has no effect in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 66
+[29-Dec-2025 07:43:59 UTC] PHP Deprecated:  Implicit conversion from float 77.5 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 52
+[29-Dec-2025 07:43:59 UTC] PHP Deprecated:  Implicit conversion from float 162.07999999999998 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 49
+[29-Dec-2025 07:43:59 UTC] PHP Deprecated:  Implicit conversion from float 177.5 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 52
+[29-Dec-2025 07:43:59 UTC] PHP Deprecated:  Implicit conversion from float 147.07999999999998 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 52
+[29-Dec-2025 07:43:59 UTC] PHP Deprecated:  Implicit conversion from float 166.16 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 49
+[29-Dec-2025 07:43:59 UTC] PHP Deprecated:  Implicit conversion from float 277.5 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 52
+[29-Dec-2025 07:43:59 UTC] PHP Deprecated:  Implicit conversion from float 151.16 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 52
+[29-Dec-2025 07:43:59 UTC] PHP Deprecated:  Implicit conversion from float 166.16 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 49
+[29-Dec-2025 07:43:59 UTC] PHP Deprecated:  Implicit conversion from float 377.5 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 52
+[29-Dec-2025 07:43:59 UTC] PHP Deprecated:  Implicit conversion from float 151.16 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 52
+[29-Dec-2025 07:43:59 UTC] PHP Deprecated:  Function imagedestroy() is deprecated since 8.5, as it has no effect since PHP 8.0 in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 61
+[29-Dec-2025 07:44:58 UTC] PHP Warning:  The use statement with non-compound name 'TCPDF' has no effect in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 71
+[29-Dec-2025 07:44:58 UTC] PHP Deprecated:  Implicit conversion from float 77.5 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 57
+[29-Dec-2025 07:44:58 UTC] PHP Deprecated:  Implicit conversion from float 162.07999999999998 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 54
+[29-Dec-2025 07:44:58 UTC] PHP Deprecated:  Implicit conversion from float 177.5 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 57
+[29-Dec-2025 07:44:58 UTC] PHP Deprecated:  Implicit conversion from float 147.07999999999998 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 57
+[29-Dec-2025 07:44:58 UTC] PHP Deprecated:  Implicit conversion from float 166.16 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 54
+[29-Dec-2025 07:44:58 UTC] PHP Deprecated:  Implicit conversion from float 277.5 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 57
+[29-Dec-2025 07:44:58 UTC] PHP Deprecated:  Implicit conversion from float 151.16 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 57
+[29-Dec-2025 07:44:58 UTC] PHP Deprecated:  Implicit conversion from float 166.16 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 54
+[29-Dec-2025 07:44:58 UTC] PHP Deprecated:  Implicit conversion from float 377.5 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 57
+[29-Dec-2025 07:44:58 UTC] PHP Deprecated:  Implicit conversion from float 151.16 to int loses precision in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 57
+[29-Dec-2025 07:44:58 UTC] PHP Deprecated:  Function imagedestroy() is deprecated since 8.5, as it has no effect since PHP 8.0 in C:\Users\adity\Documents\Career-Assessment\generate_pdf.php on line 66
